@@ -40,29 +40,38 @@
 * 2.4	Restricciones
 * 3	REQUISITOS ESPECÍFICOS
 * 3.2	Product Backlog
-* 3.2.1	Product Backlog
-* 3.3	Sprints
-* 3.3.1	Sprint 0
-* 3.3.2	Spint 1	
-* 3.3.3	Spint 2	
+* 3.2	Sprints
+* 3.2.1	Sprint 0
+* 3.2.2	Spint 1	
+* 3.2.3	Spint 2	
+
+
+***
+
+***
 
 
 
-
-### Introducción
+# 1. Introducción
 
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de procesos y control de una aplicación móvil. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 
-### Propósito
+## 1.1 Propósito
 
 El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, dentro de la plataforma, por los visitantes.
-Alcance
+
+## 1.2 Alcance
 
 Esta especificación de requisitos está dirigida a los desarrolladores de la aplicación. El objetivo principal es identificar qué herramientas se van a utilizar al momento de desarrollar este sistema de manera que tenga mayor eficiencia en un futuro. 
 
+## 1.3 Limitaciones
 
-### Personal involucrado	
+...........
+
+
+
+## 1.4 Personal involucrado	
 
 Nombre
 Marcelo Delgado
@@ -171,7 +180,7 @@ troncosobraianaxel@gmail.com
 
 
 
-### Definiciones, acrónimos y abreviaturas
+## 1.5 Definiciones, acrónimos y abreviaturas
 
 Nombre
 Descripción
@@ -191,7 +200,7 @@ Moodle
 Aula Virtual
 
 
-### Referencias
+## 1.6 Referencias
 
 Titulo del Documento
 Referencia
@@ -202,15 +211,16 @@ IEEE
 
 
 
-### Resumen
+### 1.7 Resumen
 
-Breve resumen de las secciones del documento.
-Descripción general
+.....
 
-### Perspectiva del producto
+# 2. Descripción general
+
+## 2.1 Perspectiva del producto
 El sistema será un producto diseñado para trabajar en entornos WEB, lo que permitirá su utilización de forma rápida y eficaz.
 
-### Características de los usuarios
+## 2.2 Características de los usuarios
 
 Tipo de usuario
 Usuario que contrata servicios
@@ -233,21 +243,18 @@ Actividades
 Poder crear su usuario, loguearse en la web y ponerse en contacto usuarios finales. Crea su perfil especificando el servicio que brinda, carga fotos de sus trabajos y descripción de los servicios que ofrece.  Puede editar o eliminar su cuenta.
 
 
-.
-Restricciones
+## 2.3 Restricciones
 Interfaz para ser usada con internet (solamente).
 Lenguajes y tecnologías en uso: HTML, CSS, Bootstrap, JavaScript, MySQL. 
 Los servidores deben ser capaces de atender consultas concurrentemente.
 		
 El sistema deberá tener un diseño e implementación sencilla, intuitiva y funcional, independiente de la plataforma o del lenguaje de programación.
 
-Requisitos específicos
 
+# 3. Requisitos específicos
 
-## Product Backlog
+## 3.1 Product Backlog
 
-
-### HISTORIAS DE USUARIOS
 
 * #US01: Como Usuario Cliente me gustaría encontrar profesionales que ofrezcan servicios de mantenimiento domiciliario para elegir entre varias opciones.
 * #US02: Como Usuario Cliente quiero poder buscar profesionales o filtrarlos por categorías para encontrar más rápido el servicio que necesito.
@@ -274,7 +281,7 @@ Requisitos específicos
 
 
 
-### 3.2 Sprints.
+## 3.2 Sprints.
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
