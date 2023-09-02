@@ -1,4 +1,7 @@
-### </div><br /><br /><p dir="ltr" style="line-height:1.2;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:10pt;font-family:Arial,sans-serif;color:#365f91;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"></span></p><br /><br /><br /><br /></b>Especificación de requisitos de software
+
+***
+
+### </div><br /><br /><br /><br /></b>Especificación de requisitos de software
 
 ##  Proyecto: Workflix Aplicación Móvil
 
@@ -6,9 +9,11 @@
 
 2023
 
+### </div><br /><br /><br /><br /></b>
+
 ***
 
-
+### </div><br /><br /><br /><br /></b>
 
 ### Ficha del documento
 
@@ -18,10 +23,7 @@
 | 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian |  | Se comienza con la construcción de la documentación. Se redactan historias de usuarios | 
 
 
-
-
-
-
+### </div><br /><br /></b>
 
 
 ### Contenido
@@ -50,7 +52,7 @@
 
 ***
 
-
+### </div><br /><br /></b>
 
 # 1. Introducción
 
@@ -215,6 +217,7 @@ IEEE
 
 .....
 
+### </div><br /><br /></b>
 # 2. Descripción general
 
 ## 2.1 Perspectiva del producto
@@ -249,7 +252,7 @@ Lenguajes y tecnologías en uso: HTML, CSS, Bootstrap, JavaScript, MySQL.
 Los servidores deben ser capaces de atender consultas concurrentemente.
 		
 El sistema deberá tener un diseño e implementación sencilla, intuitiva y funcional, independiente de la plataforma o del lenguaje de programación.
-
+### </div><br /><br /></b>
 
 # 3. Requisitos específicos
 
