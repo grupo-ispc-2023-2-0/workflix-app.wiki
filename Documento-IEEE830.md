@@ -56,20 +56,30 @@
 
 # 1. Introducción
 
-Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de procesos y control de una aplicación móvil. Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
+Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de procesos y control de una aplicación móvil (WorkflixApp). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 
 ## 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, dentro de la plataforma, por los visitantes.
+El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes.
 
 ## 1.2 Alcance
 
-Esta especificación de requisitos está dirigida a los desarrolladores de la aplicación. El objetivo principal es identificar qué herramientas se van a utilizar al momento de desarrollar este sistema de manera que tenga mayor eficiencia en un futuro. 
+Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así también información técnica sobre el proceso de desarrollo en sí.
+
+La aplicación funcionará como mediador entre quien ofrece un servicio doméstico y quien lo necesita.
+
+El sistema permitirá al usuario Profesional darse de alta en la aplicación, así como iniciar sesión,  modificar datos personales y profesionales.
+
+El sistema permitirá, además, al usuario Administrador dar de baja al usuario Profesional si este no resperata las normas de ética y buenas costumbres.
+
+El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
 ## 1.3 Limitaciones
-
-...........
+* El usuario cliente no podrá darse de alta o iniciar seción en la aplicación.
+* El usuario cliente solo se prodrá contactar con el usuario profesional por fuera de la aplicación.
+* El sistema no soportará pasarela de pago.
+* El sistema no se responsabilizará por operaciones realizadas a partir del contacto entre usuarios.
 
 
 
@@ -110,8 +120,9 @@ Esta especificación de requisitos está dirigida a los desarrolladores de la ap
 
 
 ### 1.7 Resumen
+Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
-.....
+WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezcan sus servicios de mantenimiento domiciliario y los usuarios clientes puedan elegir, de acuerdo a la información brindada, entre una amplia gama de profesionales.
 
 ### </div><br /><br /></b>
 # 2. Descripción general
@@ -132,9 +143,10 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 * Interfaz para ser usada con internet (solamente).
 * Lenguajes y tecnologías en uso: Android, Java, Firebase y/o MySQL.
 * El sistema se diseñará según un modelo cliente/servidor.
-* El sistema deberá tener un diseño e implementación sencillos
+* El sistema deberá tener un diseño e implementación sencillos.
+* No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
+
 		
-El sistema deberá tener un diseño e implementación sencilla, intuitiva y funcional, independiente de la plataforma o del lenguaje de programación.
 ### </div><br /><br /></b>
 
 # 3. Requisitos específicos
