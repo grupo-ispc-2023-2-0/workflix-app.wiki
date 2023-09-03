@@ -73,142 +73,38 @@ Esta especificación de requisitos está dirigida a los desarrolladores de la ap
 
 
 
-## 1.4 Personal involucrado	
+## 1.4 Personal involucrado
 
-Nombre
-Marcelo Delgado
-Rol
-Scrum Master / Desarrollador
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-marceloedelgado@gmail.com
-
-
-
-Nombre
-Mariela Beatriz Gómez
-Rol
-Scrum Master / Desarrolladora
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-marielagomez_95@hotmail.com
-
-
-
-
-Nombre
-Erick López
-Rol
-Desarrollador
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-erick.keyer@gmail.com
-
-
-
-
-Nombre
-Valentino Lorenti
-Rol
-Desarrollador
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-lorentivalentino@gmail.com
-
-
-
-Nombre
-Yandira, Díaz
-Rol
-Desarrolladora
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-yandiradiaz1@gmail.com
-
-
-
-Nombre
-Diego Giménez
-Rol
-Desarrollador
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-fabian.diego@gmailcom
-
-
-Nombre
-Natalia Beatriz Alvarez
-Rol
-Desarrolladora
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-natalia.humanista@gmail.com
-
-
-
-Nombre
-Braian  Troncoso
-Rol
-Desarrollador
-Categoría Profesional
-Estudiante
-Responsabilidad
-Diseño y programación del sistema
-Información de contacto
-troncosobraianaxel@gmail.com
-
-
-
+| Nombre | Rol | Categoría Profesional | Responsabilidad | Información de contacto |
+| ----- | ----- | ----- | ----- | ----- |
+| Marcelo Delgado | Scrum Master / Desarrollador | Estudiante | Diseño y programación del sistema | marceloedelgado@gmail.com |
+| Mariela Beatriz Gómez | Scrum Master / Desarrolladora | Estudiante | Diseño y programación del sistema | marielagomez_95@hotmail.com |
+| Erick López | Desarrollador | Estudiante | Diseño y programación del sistema | erick.keyer@gmail.com |
+| Valentino Lorenti | Desarrollador | Estudiante | Diseño y programación del sistema | lorentivalentino@gmail.com |
+| Yandira, Díaz | Desarrolladora | Estudiante | Diseño y programación del sistema | yandiradiaz1@gmail.com |
+| Diego Giménez | Desarrollador | Estudiante | Diseño y programación del sistema | fabian.diego@gmailcom |
+| Natalia Beatriz Alvarez | Desarrolladora | Estudiante | Diseño y programación del sistema | natalia.humanista@gmail.com |
+| Braian  Troncoso | Desarrollador | Estudiante | Diseño y programación del sistema | troncosobraianaxel@gmail.com |
 
 
 ## 1.5 Definiciones, acrónimos y abreviaturas
 
-Nombre
-Descripción
-Usuario
-Persona que usará el sistema para gestionar procesos
-SIS-I
-Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos
-ERS
-Especificación de Requisitos Software
-RF
-Requerimiento Funcional
-RNF
-Requerimiento No Funcional
-FTP
-Protocolo de Transferencia de Archivos
-Moodle
-Aula Virtual
+| Nombre | Descripción |
+| ----- | ----- |
+| Usuario | Persona que usará el sistema para gestionar procesos |
+| SIS-I | Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos |
+| ERS | Especificación de Requisitos Software |
+| RF | Requerimiento Funcional |
+| RNF | Requerimiento No Funcional |
+| FTP | Protocolo de Transferencia de Archivos |
+
 
 
 ## 1.6 Referencias
 
-Titulo del Documento
-Referencia
-Standard IEEE 830 - 1998
-IEEE
-
+| Título del Documento | Referencia |
+| ----- | ----- |
+| Standard IEEE 830 - 1998 | IEEE |
 
 
 
@@ -221,35 +117,22 @@ IEEE
 # 2. Descripción general
 
 ## 2.1 Perspectiva del producto
-El sistema será un producto diseñado para trabajar en entornos WEB, lo que permitirá su utilización de forma rápida y eficaz.
+El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios profesionales. Los usuarios clientes podrán tener información de los profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
 
 ## 2.2 Características de los usuarios
 
-Tipo de usuario
-Usuario que contrata servicios
-Formación
-Manejo de entornos web
-
-
-Actividades
-Observar servicios disponibles. Poder crear su usuario, loguearse en la web y ponerse en contacto con usuarios proveedores de servicios. Puede editar o eliminar su cuenta, hacer comentarios y dar puntajes.
-
-
-
-
-
-Tipo de usuario
-Usuario que brinda servicios
-Formación
-Manejo de entornos web
-Actividades
-Poder crear su usuario, loguearse en la web y ponerse en contacto usuarios finales. Crea su perfil especificando el servicio que brinda, carga fotos de sus trabajos y descripción de los servicios que ofrece.  Puede editar o eliminar su cuenta.
+| Tipo de usuario | Formación | Actividades |
+| --------------- | --------- | -------------------------------------------------------------------------------------------|
+| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de usuarios. |
+| Cliente | Manejo de aplicaciones móviles | Observar servicios y profesionales disponibles. Ponerse en contacto con usuarios proveedores de servicios. |
+| Profesional | Manejo de aplicaciones móviles | Darse de alta e iniciar sesión. Modificación de datos personales y de servicios que brinda. |
 
 
 ## 2.3 Restricciones
-Interfaz para ser usada con internet (solamente).
-Lenguajes y tecnologías en uso: HTML, CSS, Bootstrap, JavaScript, MySQL. 
-Los servidores deben ser capaces de atender consultas concurrentemente.
+* Interfaz para ser usada con internet (solamente).
+* Lenguajes y tecnologías en uso: Android, Java, Firebase y/o MySQL.
+* El sistema se diseñará según un modelo cliente/servidor.
+* El sistema deberá tener un diseño e implementación sencillos
 		
 El sistema deberá tener un diseño e implementación sencilla, intuitiva y funcional, independiente de la plataforma o del lenguaje de programación.
 ### </div><br /><br /></b>
