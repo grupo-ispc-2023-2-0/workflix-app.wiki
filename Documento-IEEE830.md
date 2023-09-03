@@ -61,7 +61,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 
 ## 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes.
+El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes/clientes.
 
 ## 1.2 Alcance
 
@@ -76,8 +76,8 @@ El sistema permitirá, además, al usuario Administrador dar de baja al usuario 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
 ## 1.3 Limitaciones
-* El usuario cliente no podrá darse de alta o iniciar seción en la aplicación.
-* El usuario cliente solo se prodrá contactar con el usuario profesional por fuera de la aplicación.
+* El usuario cliente no podrá darse de alta o iniciar sesión en la aplicación.
+* El usuario cliente solo se podrá contactar con el usuario profesional por fuera de la aplicación.
 * El sistema no soportará pasarela de pago.
 * El sistema no se responsabilizará por operaciones realizadas a partir del contacto entre usuarios.
 
@@ -107,6 +107,9 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | RF | Requerimiento Funcional |
 | RNF | Requerimiento No Funcional |
 | FTP | Protocolo de Transferencia de Archivos |
+| Administrador | Persona que utilizará el sistema para gestionar bajas de profesionales|
+| Cliente | Persona que utilizará el sistemas para ver catálogo de profesionales |
+| Profesional | Persona que utilizará el sistema para ofrecer sus servicios |
 
 
 
@@ -134,7 +137,7 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 
 | Tipo de usuario | Formación | Actividades |
 | --------------- | --------- | -------------------------------------------------------------------------------------------|
-| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de usuarios. |
+| Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de Profesionales. |
 | Cliente | Manejo de aplicaciones móviles | Observar servicios y profesionales disponibles. Ponerse en contacto con usuarios proveedores de servicios. |
 | Profesional | Manejo de aplicaciones móviles | Darse de alta e iniciar sesión. Modificación de datos personales y de servicios que brinda. |
 
@@ -158,19 +161,16 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 * #US02: Como Usuario Cliente quiero poder buscar profesionales o filtrarlos por categorías para encontrar más rápido el servicio que necesito.
 * #US03: Como Usuario Cliente una vez elegido el profesional quisiera tener la posibilidad de acceder a más detalles sobre el mismo para contratarlo.
 * #US04: Como Usuario Cliente me gustaría tener un botón para que me redireccione directamente al whatsapp del profesional para contactarlo.
-* #US05: ComComo Usuario Cliente me gustaría poder calificar a los profesionales de acuerdo a la prestación del servicio que me brindaron para que otros usuarios puedan tener referencias.
+* #US05: Como Usuario Cliente me gustaría poder calificar a los profesionales de acuerdo a la prestación del servicio que me brindaron para que otros usuarios puedan tener referencias.
 * #US06: Como Usuario Cliente me gustaría que en la aplicación se muestre el precio o presupuesto mínimo de trabajo para decidir si contactarlo o no al profesional.
 * #US07: Como Usuario Profesional me gustaría poder Registrarme en la aplicación para ofrecer mis servicios.
-* #US08: Como Usuario Profesional, una vez Registrado, me gustaría poder Loguearme para configurar mi perfil.
+* #US08: Como Usuario Profesional, una vez Registrado, me gustaría poder iniciar sesión para configurar mi perfil.
 * #US09: Como Usuario Profesional me gustaría poder editar mi perfil profesional para ofrecer mis servicios.
 * #US10: Como Usuario Profesional me gustaría poder establecer la tarifa mínima de visita a domicilio para tener visibilidad en la aplicación.
-* #US11:  Como Usuario Profesional me gustaría poder agregar una foto de perfil para que el cliente me reconozca.
-* #US12:  Como Usuario Profesional me gustaría poder limitar mi horario laboral para no recibir consultas fuera del horario establecido.
-* #US13: 
-* #US14: 
-
-* #US13: 
-* #US14: 
+* #US11: Como Usuario Profesional me gustaría poder agregar una foto de perfil para que el cliente me reconozca.
+* #US12: Como Usuario Profesional me gustaría poder limitar mi horario laboral para no recibir consultas fuera del horario establecido.
+* #US13: Como Usuario Profesional quiero tener la opción de modificar mi perfil para poder modificar mis datos.
+* #US14: Como Usuario Profesional me gustaría poder recuperar mi contraseña para poder acceder al sitio en caso de haberla olvidado.
 * #US15: 
 * #US16: 
 * #US17: 
