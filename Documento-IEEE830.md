@@ -164,8 +164,8 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 * #US05: Como Usuario Cliente me gustaría poder calificar a los profesionales de acuerdo a la prestación del servicio que me brindaron para que otros usuarios puedan tener referencias.
 * #US06: Como Usuario Cliente me gustaría que en la aplicación se muestre el precio o presupuesto mínimo de trabajo para decidir si contactarlo o no al profesional.
 * #US07: Como Usuario Profesional me gustaría poder Registrarme en la aplicación para ofrecer mis servicios.
-* #US08: Como Usuario Profesional, una vez Registrado, me gustaría poder iniciar sesión para configurar mi perfil.
-* #US09: Como Usuario Profesional me gustaría poder editar mi perfil profesional para ofrecer mis servicios.
+* #US08: Como Usuario Profesional, una vez Registrado, me gustaría poder iniciar sesión para acceder a la página.
+* #US09: Como Usuario Profesional me gustaría poder acceder a mi perfil profesional para revisar mis datos.
 * #US10: Como Usuario Profesional me gustaría poder establecer la tarifa mínima de visita a domicilio para tener visibilidad en la aplicación.
 * #US11: Como Usuario Profesional me gustaría poder agregar una foto de perfil para que el cliente me reconozca.
 * #US12: Como Usuario Profesional me gustaría poder limitar mi horario laboral para no recibir consultas fuera del horario establecido.
