@@ -61,7 +61,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 
 ## 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes/clientes.
+El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes/clientes. La presente aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
 
 ## 1.2 Alcance
 
