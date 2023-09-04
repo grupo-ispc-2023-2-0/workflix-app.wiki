@@ -171,10 +171,6 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 * #US12: Como Usuario Profesional me gustaría poder limitar mi horario laboral para no recibir consultas fuera del horario establecido.
 * #US13: Como Usuario Profesional quiero tener la opción de modificar mi perfil para poder modificar mis datos.
 * #US14: Como Usuario Profesional me gustaría poder recuperar mi contraseña para poder acceder al sitio en caso de haberla olvidado.
-* #US15: 
-* #US16: 
-* #US17: 
-* #US18: 
 
 
 
@@ -183,7 +179,7 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17 |
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14 |
 | Responsabilidades | Definir Proyecto.Definir Scrum Master inicial y registrar cada integrante faltante dentro del repositorio a trabajar. Revisar documentación IEEE830 si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances. Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas |
 | Calendario        | CIERRE: 05/09 /2023                                                                                     |
 |Inconvenientes:    |  |
