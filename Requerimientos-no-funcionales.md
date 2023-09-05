@@ -22,3 +22,41 @@ Escalabilidad:
 
 El sistema debe poder manejar un aumento del 50% en el tráfico de usuarios sin degradación del rendimiento.
 La arquitectura debe ser modular y permitir la adición de nuevos módulos o funcionalidades sin cambios importantes en el sistema existente.
+
+Usabilidad:
+
+La interfaz de usuario debe ser intuitiva y seguir las mejores prácticas de diseño.
+Debe ser accesible para personas con discapacidades, siguiendo las pautas de accesibilidad web (WCAG).
+
+
+Mantenibilidad:
+
+El código debe estar bien documentado.
+Se deben seguir estándares de codificación y buenas prácticas.
+Deben ser fáciles de realizar actualizaciones y correcciones de errores.
+
+
+Cumplimiento normativo:
+
+La aplicación debe cumplir con las regulaciones y leyes relevantes, como el RGPD para la protección de datos personales.
+
+
+Fiabilidad:
+
+El sistema debe tener un tiempo promedio entre fallas de al menos 1000 horas.
+
+
+Interoperabilidad:
+
+La aplicación debe ser compatible con los celulares más comunes.
+
+
+Rendimiento de la base de datos:
+
+Las consultas a la base de datos deben ejecutarse en menos de 100 milisegundos.
+Deben implementarse índices eficientes para acelerar las búsquedas.
+
+Interoperabilidad: 
+
+La aplicación debe permitir a los usuarios comunicarse de manera efectiva y sin problemas con WhatsApp.
+
