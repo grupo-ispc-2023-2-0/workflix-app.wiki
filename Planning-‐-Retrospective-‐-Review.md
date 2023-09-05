@@ -1,6 +1,6 @@
 Planning - Retrospective - Review
 
-### 02/09 - Review-Retrospective - Sprint 0
+### 04/09 - Review-Retrospective - Sprint 0
 
 **Fecha: 28/08 al 05/09**
 
@@ -26,7 +26,7 @@ _Developers:_
 
 * Diaz Yandira 
 * Gimenez Diego
-* Alvarez Natali
+* Alvarez Natalia
 * Troncoso Brian
 * Delgado Marcelo 
 * Gómez Mariela 
@@ -38,7 +38,7 @@ _Developers:_
 * Scrum Master Delgado, Marcelo
 * Scrum Master Gómez Mariela
 
-_Planificación del Sprint 0_
+_Planificación del Sprint 0_ (22/08/2023)
 
 **Nombres de los miembros del equipo de desarrollo:**
 
@@ -46,7 +46,7 @@ _Developers:_
 
 * Diaz Yandira 
 * Gimenez Diego
-* Alvarez Natali
+* Alvarez Natalia
 * Troncoso Brian
 * Delgado Marcelo 
 * Gómez Mariela 
