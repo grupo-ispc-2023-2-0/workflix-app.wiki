@@ -133,6 +133,51 @@ WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezc
 ## 2.1 Perspectiva del producto
 El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios profesionales. Los usuarios clientes podrán tener información de los profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
 
+**Especificaciones:**
+
+_Experiencia del usuario:_
+
+Diseño de interfaces de usuario intuitivas y atractivas.
+Facilidad de navegación y flujo de usuario sin problemas.
+
+_Valor para el usuario:_
+
+Identificar y resolver problemas o necesidades reales de los usuarios.
+Ofrecer características y funcionalidades que mejoren la vida de los usuarios de manera significativa.
+Incorporar retroalimentación de los usuarios para mejorar constantemente la aplicación.
+
+_Rendimiento y velocidad:_
+
+Velocidad de carga rápida de la aplicación y sus contenidos.
+Rendimiento óptimo incluso en dispositivos móviles con recursos limitados.
+Uso eficiente de la batería y datos móviles.
+
+_Seguridad:_
+
+Protección de datos personales y sensibles de los usuarios.
+Implementación de medidas de seguridad, como autenticación segura y cifrado de datos.
+Protección contra posibles vulnerabilidades y ataques.
+
+_Compatibilidad y escalabilidad:_
+
+Compatibilidad con múltiples plataformas (Android, iOS, etc.) si es relevante.
+Escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades.
+
+_Monetización:_
+
+Estrategia de monetización clara, a través de un porcentaje por cada venta de servicio.
+Ofrecer opciones que no molesten a los usuarios o interfieran con la experiencia de uso.
+
+_Actualizaciones y mantenimiento:_
+
+Planificación de actualizaciones regulares para agregar nuevas características y corregir errores.
+
+_Cumplimiento normativo:_
+
+Cumplimiento de políticas de tiendas de aplicaciones (App Store, Google Play, etc.).
+
+
+
 ## 2.2 Características de los usuarios
 
 | Tipo de usuario | Formación | Actividades |
@@ -200,36 +245,6 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 
 -------------------------------------------------------------------------------------------------------------------------------
 
-Perspectiva de producto
-
-
-Experiencia del usuario:
-
-Diseño de interfaces de usuario intuitivas y atractivas.
-Facilidad de navegación y flujo de usuario sin problemas.
-
-Valor para el usuario:
-
-Identificar y resolver problemas o necesidades reales de los usuarios.
-Ofrecer características y funcionalidades que mejoren la vida de los usuarios de manera significativa.
-Incorporar retroalimentación de los usuarios para mejorar constantemente la aplicación.
-
-Rendimiento y velocidad:
-
-Velocidad de carga rápida de la aplicación y sus contenidos.
-Rendimiento óptimo incluso en dispositivos móviles con recursos limitados.
-Uso eficiente de la batería y datos móviles.
-
-Seguridad:
-
-Protección de datos personales y sensibles de los usuarios.
-Implementación de medidas de seguridad, como autenticación segura y cifrado de datos.
-Protección contra posibles vulnerabilidades y ataques.
-
-Compatibilidad y escalabilidad:
-
-Compatibilidad con múltiples plataformas (Android, iOS, etc.) si es relevante.
-Escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades.
 
 
 
