@@ -178,6 +178,7 @@ Cumplimiento de políticas de tiendas de aplicaciones (App Store, Google Play, e
 
 
 
+
 ## 2.2 Características de los usuarios
 
 | Tipo de usuario | Formación | Actividades |
