@@ -30,22 +30,24 @@
 * FICHA DEL DOCUMENTO
 * CONTENIDO
 * 1	INTRODUCCIÓN
-* 1.1	Propósito
-* 1.2	Alcance
-* 1.3	Personal involucrado
-* 1.4	Definiciones, acrónimos y abreviaturas
-* 1.5	Referencias
-* 1.6	Resumen
+> * 1.1	Propósito
+> * 1.2	Alcance
+> * 1.3	Personal involucrado
+> * 1.4	Definiciones, acrónimos y abreviaturas
+> * 1.5	Referencias
+> * 1.6	Resumen
 * 2	DESCRIPCIÓN GENERAL
-* 2.1	Perspectiva del producto
-* 2.3	Características de los usuarios
-* 2.4	Restricciones
+> * 2.1	Perspectiva del producto
+> * 2.2	Características de los usuarios
+> * 2.3	Restricciones
+> * 2.4 Suposiciones y dependencias
 * 3	REQUISITOS ESPECÍFICOS
-* 3.2	Product Backlog
-* 3.2	Sprints
-* 3.2.1	Sprint 0
-* 3.2.2	Spint 1	
-* 3.2.3	Spint 2	
+> * 3.1	Product Backlog
+
+> * 3.3	Sprints
+> * 3.3.1	Sprint 0
+> * 3.3.2	Spint 1	
+> * 3.3.3	Spint 2	
 
 
 ***
@@ -59,11 +61,11 @@
 Este documento es una Especificación de Requisitos de Software (ERS) para el Sistema de información para la gestión de procesos y control de una aplicación móvil (WorkflixApp). Esta especificación se ha estructurado basándose en las directrices dadas por el estándar IEEE Práctica Recomendada para Especificaciones de Requisitos Software ANSI/IEEE 830, 1998.
 
 
-## 1.1 Propósito
+> ## 1.1 Propósito
 
 El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes/clientes. La presente aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
 
-## 1.2 Alcance
+> ## 1.2 Alcance
 
 Esta especificación está dirigida al usuario principal del sistema y contendrá los requerimientos analizados y acordados con el usuario como así también información técnica sobre el proceso de desarrollo en sí.
 
@@ -75,7 +77,7 @@ El sistema permitirá, además, al usuario Administrador dar de baja al usuario 
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
-## 1.3 Limitaciones
+> ## 1.3 Limitaciones
 * El usuario cliente no podrá darse de alta o iniciar sesión en la aplicación.
 * El usuario cliente solo se podrá contactar con el usuario profesional por fuera de la aplicación.
 * El sistema no soportará pasarela de pago.
@@ -83,7 +85,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 
 
 
-## 1.4 Personal involucrado
+> ## 1.4 Personal involucrado
 
 | Nombre | Rol | Categoría Profesional | Responsabilidad | Información de contacto |
 | ----- | ----- | ----- | ----- | ----- |
@@ -97,12 +99,11 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | Braian  Troncoso | Desarrollador | Estudiante | Diseño y programación del sistema | troncosobraianaxel@gmail.com |
 
 
-## 1.5 Definiciones, acrónimos y abreviaturas
+> ## 1.5 Definiciones, acrónimos y abreviaturas
 
 | Nombre | Descripción |
 | ----- | ----- |
 | Usuario | Persona que usará el sistema para gestionar procesos |
-| SIS-I | Sistema de Información Web para la Gestión de Procesos Administrativos y Académicos |
 | ERS | Especificación de Requisitos Software |
 | RF | Requerimiento Funcional |
 | RNF | Requerimiento No Funcional |
@@ -113,7 +114,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 
 
 
-## 1.6 Referencias
+> ## 1.6 Referencias
 
 | Título del Documento | Referencia |
 | ----- | ----- |
@@ -122,7 +123,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 
 
 
-### 1.7 Resumen
+> ### 1.7 Resumen
 Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
 WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezcan sus servicios de mantenimiento domiciliario y los usuarios clientes puedan elegir, de acuerdo a la información brindada, entre una amplia gama de profesionales.
@@ -130,10 +131,10 @@ WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezc
 ### </div><br /><br /></b>
 # 2. Descripción general
 
-## 2.1 Perspectiva del producto
+> ## 2.1 Perspectiva del producto
 El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios profesionales. Los usuarios clientes podrán tener información de los profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
 
-**Especificaciones:**
+>> **Especificaciones:**
 
 _Experiencia del usuario:_
 
@@ -179,7 +180,7 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 
 
-## 2.2 Características de los usuarios
+> ## 2.2 Características de los usuarios
 
 | Tipo de usuario | Formación | Actividades |
 | --------------- | --------- | -------------------------------------------------------------------------------------------|
@@ -188,19 +189,24 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 | Profesional | Manejo de aplicaciones móviles | Darse de alta e iniciar sesión. Modificación de datos personales y de servicios que brinda. |
 
 
-## 2.3 Restricciones
+> ## 2.3 Restricciones
 * Interfaz para ser usada con internet (solamente).
 * Lenguajes y tecnologías en uso: Android, Java, Firebase y/o MySQL.
 * El sistema se diseñará según un modelo cliente/servidor.
 * El sistema deberá tener un diseño e implementación sencillos.
 * No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
 
+> ## 2.5 Suposiciones y dependencias
+* Se asume que los requisitos aquí descritos son estables
+* Los equipos en los que se vaya a ejecutar el sistema deben cumplir los requisitos antes indicados para garantizar una ejecución correcta de la misma
+
+
 		
 ### </div><br /><br /></b>
 
 # 3. Requisitos específicos
 
-## 3.1 Product Backlog
+> ## 3.1 Product Backlog
 
 
 * #US01: Como Usuario Cliente me gustaría encontrar profesionales que ofrezcan servicios de mantenimiento domiciliario para elegir entre varias opciones.
@@ -223,7 +229,7 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 
 
-## 3.2 Sprints.
+> ## 3.2 Sprints.
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
