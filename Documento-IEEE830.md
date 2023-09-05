@@ -217,7 +217,9 @@ Cumplimiento de políticas de tiendas de aplicaciones (App Store, Google Play, e
 * #US12: Como Usuario Profesional me gustaría poder limitar mi horario laboral para no recibir consultas fuera del horario establecido.
 * #US13: Como Usuario Profesional quiero tener la opción de modificar mi perfil para poder modificar mis datos.
 * #US14: Como Usuario Profesional me gustaría poder recuperar mi contraseña para poder acceder al sitio en caso de haberla olvidado.
-
+* #US15: Como Usuario Profesional me gustaría poder solicitar eliminar mi cuenta en caso de no usarla más.
+* #US16: Como Usuario Administrador quiero poder listar o editar la información de los usuarios profesionales.
+* #US17: Como Usuario Administrador me gustaría que los usuarios puedan tomar contacto conmigo para evacuar eventuales dudas o realizar sugerencias.
 
 
 
