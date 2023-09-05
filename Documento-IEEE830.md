@@ -160,8 +160,8 @@ Protección contra posibles vulnerabilidades y ataques.
 
 _Compatibilidad y escalabilidad:_
 
-Compatibilidad con múltiples plataformas (Android, iOS, etc.) si es relevante.
-Escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades.
+Por el momento la aplicación solo tendrá compatibilidad con sistema Android.
+Se prevee  la escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades y plataformas.
 
 _Monetización:_
 
@@ -174,7 +174,7 @@ Planificación de actualizaciones regulares para agregar nuevas características
 
 _Cumplimiento normativo:_
 
-Cumplimiento de políticas de tiendas de aplicaciones (App Store, Google Play, etc.).
+Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 
 
