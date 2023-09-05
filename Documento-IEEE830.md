@@ -198,6 +198,38 @@ El sistema será un producto diseñado para ser utilizado en teléfonos intelige
 | Calendario        | CIERRE: 23/10 /2023                                                                                     |
 |Inconvenientes:    |  |
 
+-------------------------------------------------------------------------------------------------------------------------------
+
+Perspectiva de producto
+
+
+Experiencia del usuario:
+
+Diseño de interfaces de usuario intuitivas y atractivas.
+Facilidad de navegación y flujo de usuario sin problemas.
+
+Valor para el usuario:
+
+Identificar y resolver problemas o necesidades reales de los usuarios.
+Ofrecer características y funcionalidades que mejoren la vida de los usuarios de manera significativa.
+Incorporar retroalimentación de los usuarios para mejorar constantemente la aplicación.
+
+Rendimiento y velocidad:
+
+Velocidad de carga rápida de la aplicación y sus contenidos.
+Rendimiento óptimo incluso en dispositivos móviles con recursos limitados.
+Uso eficiente de la batería y datos móviles.
+
+Seguridad:
+
+Protección de datos personales y sensibles de los usuarios.
+Implementación de medidas de seguridad, como autenticación segura y cifrado de datos.
+Protección contra posibles vulnerabilidades y ataques.
+
+Compatibilidad y escalabilidad:
+
+Compatibilidad con múltiples plataformas (Android, iOS, etc.) si es relevante.
+Escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades.
 
 
 
