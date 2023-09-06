@@ -43,11 +43,12 @@
 > * 2.4 Suposiciones y dependencias
 * 3	REQUISITOS ESPECÍFICOS
 > * 3.1	Product Backlog
-
-> * 3.3	Sprints
-> * 3.3.1	Sprint 0
-> * 3.3.2	Spint 1	
-> * 3.3.3	Spint 2	
+> * 3.2 Requerimiento Funcionales
+> * 3.3 Requerimiento No Funcionales
+> * 3.4	Sprints
+> * 3.4.1	Sprint 0
+> * 3.4.2	Sprint 1	
+> * 3.4.3	Sprint 2	
 
 
 ***
@@ -227,9 +228,19 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 * #US16: Como Usuario Administrador quiero poder listar o editar la información de los usuarios profesionales.
 * #US17: Como Usuario Administrador me gustaría que los usuarios puedan tomar contacto conmigo para evacuar eventuales dudas o realizar sugerencias.
 
+> ## 3.2 Requerimiento Funcionales
+
+([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit))
 
 
-> ## 3.2 Sprints.
+
+> ## 3.3 Requerimiento Funcionales
+
+([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit))
+
+
+
+> ## 3.4 Sprints.
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
