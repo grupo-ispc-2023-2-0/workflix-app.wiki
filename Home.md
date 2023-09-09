@@ -11,4 +11,4 @@
 * GÓMEZ, Mariela
 * LÓPEZ, Erick
 * LORENTI, Valentino
-* TRONCOSO, Brian
+* TRONCOSO, Braian
