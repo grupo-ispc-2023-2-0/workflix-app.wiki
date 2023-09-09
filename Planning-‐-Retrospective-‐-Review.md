@@ -182,7 +182,7 @@ El compromiso en avisar si no se llega a cumplir con los tiempos de alguna tarea
 **¿Qué hicimos bien?**
 
 Pudimos ayudarnos y colaborar para finalizar algunas tareas que quedaban pendientes.
-Comunicamos de manera entre compañeros ha empezado a mejorar, con escucha mas activa
+La comunicación entre compañeros ha empezado a mejorar, con escucha mas activa.
 La cantidad adecuada de meetings por fin de semana nos ayuda a poder estar al día con las novedades de todo el equipo.
 
 **¿Qué debemos empezar a hacer?**
