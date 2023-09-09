@@ -244,14 +244,14 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 | Nro de sprint     | 0                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14 |
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17 - #TK00 |
 | Responsabilidades | Definir Proyecto.Definir Scrum Master inicial y registrar cada integrante faltante dentro del repositorio a trabajar. Revisar documentación IEEE830 si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances. Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas |
 | Calendario        | CIERRE: 05/09 /2023                                                                                     |
 |Inconvenientes:    |  |
 
 | Nro de sprint     | 1                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    |  |
+| Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17 - #TK18 a #TK23 | |
 | Responsabilidades |  |
 | Calendario        | CIERRE: 25/09 /2023                                                                                     |
 |Inconvenientes:    |  |
