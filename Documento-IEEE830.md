@@ -230,27 +230,47 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 > ## 3.2 Requerimiento Funcionales
 
-([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit))
+([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit#bookmark=kix.xim98ju6gius))
 
+| Identificación  del requerimiento | Nombre del Requerimiento | Características | Descripción del requerimiento | Requerimiento no funcional | Prioridad |
+| ----- | ----- | ----- | ----- | ----- | ----- |
+| **RF01** | Catálogo  de profesionales | Ver opciones de profesionales que ofrecen servicios | Plantilla con los profesionales que ofrecen sus servicios | RNF01 - RNF02 - RNF03 - RNF04 | Media |
+| **RF02** | Registrar usuarios | Los usuarios Profesionales deberán registrarse para poder ofrecer sus servicios | El sistema permitirá al usuario Administrador registrarse. Mediante formulario de registración el usuario debe suministrar datos como: Nombre, Apellido, E-mail, Usuario, Password, etc | RNF01 - RNF02 - RNF03 - RNF04 - RNF05 - RNF07 | Alta |
+| **RF03** | Autenticar usuarios | Los usuarios deberán identificarse para acceder al sistema| El sistema podrá ser consultado por cualquier usuario dependiendo su nivel de accesibilidad. | RNF01 - RNF02 - RNF04 - RNF05 - RNF06 - RNF07 | Alta |
+| **RF04** | Perfil | Los usuarios Profesionales podrán acceder a su perfil | El sistema permitirá que los usuarios Profesionales accedan a su perfil para ver, agregar o modificar información. | RNF01 - RNF02 - RNF05 -RNF07 | Media/Alta |
+| **RF05** | Recuperar contraseña | El usuario Profesional podrá solicitar una nueva contraseña en caso de olvidarla | Se brindará un formulario de recuperación de contraseña en caso de necesitarlo. | RNF01 - RNF02 - RNF03 - RNF05 - RNF07 | Alta |
+| **RF06** | Filtro | El sistema permitirá al usuario  buscar por categoría profesional | Se podrá buscar profesional por rama (plomero, albañil, gasista, etc) | RNF01 - RNF02 | Baja |
+| **RF07** | Calificación | El sistema permitirá al usuario calificar a un profesional | Como forma de recomendación a otros usuarios | RNF01 | | Baja |
+| **RF08** | Detalle Profesional | Ampliar la información de los profesionales. | Para poder visualizar la información completa del profesional | RNF01 - RNF02 - RNF03 - RNF04 - RNF07 | Media |
+| **RF09** | Gestión de usuarios | El sistema permitirá al Administrador modificar datos del profesional | Permite al administrador modificar datos de los profesionales o darlos de baja. | RNF01 - RNF03 - RNF04 - RNF05 - RNF06 - RNF07 | Media/Alta |
+##### </div><br /><br /></b>
 
+> ## 3.3 Requerimiento No Funcionales
 
-> ## 3.3 Requerimiento Funcionales
+([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit#bookmark=kix.5nwfxukylkla))
 
-([ver en google doc](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit))
-
-
+| Identificación  del requerimiento | Nombre del Requerimiento | Características | Descripción del requerimiento | Prioridad |
+| ----- | ----- | ----- | ----- | ----- |
+| **RNF01** | Interfaz del sistema. | El sistema presentará una interfaz de usuario sencilla para que sea de fácil manejo a los usuarios del sistema. | El sistema debe tener una interfaz de uso intuitiva y sencilla | Alta |
+| **RNF02** | Diseño de la interfaz a la característica de la web. | El sistema deberá de tener una interfaz de usuario, teniendo en cuenta las características de la web Workflix | La interfaz de usuario debe ajustarse a las características de la web Workflix | Alta |
+| **RNF03** | Mantenimiento | El sistema debe utilizar  prácticas adecuadas y estandarizada | Facilitar actualizaciones y correcciones de errores | Media |
+| **RNF04** | Disponibilidad | El sistema tendrá que estar en funcionamiento las 24 horas los 7 días de la semana. Ya que es una aplicación diseñada para la carga de datos y comunicación entre usuarios | La disponibilidad del sistema debe ser continua con un nivel de servicio para los usuarios de 7 días por 24 horas, garantizando un esquema adecuado. | Alta |
+| **RNF05** | Seguridad | El sistema garantizara a los usuarios una seguridad en cuanto a la información que se procede en el sistema. | Garantizar la seguridad del sistema con respecto a la información y datos que se manejan. | Alta |
+| **RNF06** | Nivel de Usuario | Garantizara al usuario el acceso de información de acuerdo al nivel que posee. | Facilidades y controles para permitir el acceso a la información al personal autorizado a través de Internet, con la intención de consultar y subir información pertinente para cada una de ellas. | Alta |
+| **RNF07** | Fiabilidad | El sistema debe tener un manejo adecuado de errores y caídas | El sistema debe tener un tiempo promedio entre fallas de al menos 1000 horas. | Media |
+##### </div><br /><br /></b>
 
 > ## 3.4 Sprints.
 
 | Nro de sprint     | 0                                                                                                       |
-|-------------------|---------------------------------------------------------------------------------------------------------|
+|-------------------|------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17 - #TK00 |
-| Responsabilidades | Definir Proyecto.Definir Scrum Master inicial y registrar cada integrante faltante dentro del repositorio a trabajar. Revisar documentación IEEE830 si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances. Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas |
+| Responsabilidades | Definir Proyecto. Definir Scrum Master inicial y registrar cada integrante faltante dentro del repositorio a trabajar. Revisar documentación IEEE830 si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances. Delinear el trabajo del grupo. Crear historias de usuarios. Crear documentación y diagramas |
 | Calendario        | CIERRE: 05/09 /2023                                                                                     |
 |Inconvenientes:    |  |
 
 | Nro de sprint     | 1                                                                                                       |
-|-------------------|---------------------------------------------------------------------------------------------------------|
+|-------------------|--------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | #US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17 - #TK18 a #TK23 | |
 | Responsabilidades |  |
 | Calendario        | CIERRE: 25/09 /2023                                                                                     |
