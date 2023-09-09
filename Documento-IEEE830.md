@@ -124,7 +124,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 
 
 
-> ### 1.7 Resumen
+> ## 1.7 Resumen
 Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
 WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezcan sus servicios de mantenimiento domiciliario y los usuarios clientes puedan elegir, de acuerdo a la información brindada, entre una amplia gama de profesionales.
