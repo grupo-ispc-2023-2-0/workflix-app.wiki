@@ -121,7 +121,7 @@ _Este documento proporciona una estructura para registrar y documentar los event
 
 **Planning - Retrospective - Review**
 
-_Fecha: 11/09 al 15/09_
+_Fecha: 11/09 al 29/09_
 
 **Objetivo del Sprint 1**
 
