@@ -117,7 +117,7 @@ _Este documento proporciona una estructura para registrar y documentar los event
 
 ### 12/09 - Review-Retrospective - Sprint 1
 
-**Duración del Sprint 1:  11/09 al 15/09**
+**Duración del Sprint 1:  11/09 al 29/09**
 
 **Planning - Retrospective - Review**
 
