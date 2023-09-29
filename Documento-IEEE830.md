@@ -20,8 +20,8 @@
 
 | Fecha | Revisión | Autor | Referencias de cambios |
 | ---- | ---- | ---- | ---- |
-| 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian |  | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
-| 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian |  | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
+| 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
+| 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
 
 
 ### </div><br /><br /></b>
@@ -272,7 +272,7 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 | Nro de sprint     | 1                                                                                                       |
 |-------------------|--------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / #TK18 a #TK26, #TK28, #TK29, #TK31, #TK33, #TK34, #TK36, #TK38, #TK40. #TK42, #TK44, #TK46, #TK48 |
+| Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / #TK18 a #TK26, #TK28, #TK29, #TK31, #TK33, #TK34, #TK36, #TK38, #TK40. #TK42, #TK44, #TK46, #TK48 a #TK59 |
 | Responsabilidades | Crear Diagramas (casos de uso, clases, DER, relacional. Crear script de base de datos. Documentar avances. Maquetación en Android Studio de la aplicación. Incorporar navegabilidad completa sin funcionalidad.  |
 | Calendario        | CIERRE: 29/09 /2023                                                                                     |
 |Inconvenientes:    | Poca claridad en los enunciados de los requerimientos del sprint. Poca participación de algunos miembros |
