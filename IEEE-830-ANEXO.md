@@ -14,4 +14,19 @@ LOGIN
 ![login](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/a47df7d5-6886-4329-b476-537ce859077d)
 ![login_java](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/56710811-254a-4f0d-8604-0bb9eb6e896d)
 
+MENU
+![menu_main_java](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/352abb86-b2a7-4d17-8096-754a9bf39ece)
+![menu_main](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/a5377287-e8a7-472b-9240-1a6b804d2308)
+
+PERFIL
+![perfil](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/b3512952-d167-4400-84a2-f02929b97754)
+![perfil_java](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/074ad19c-0e80-4ae5-aa46-ae1aa33651b1)
+
+PERFIL TÉRMINOS
+![perfil_terminos](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/3490636c-1ab4-413b-9d6e-86bb610e77ef)
+![perfil_terminos_java](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/7041a278-a035-4278-8268-51ed96210691)
+
+PERFIL TÉRMINOS Y CONDICIONES
+![perfil_terminos_condiciones](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/58efac49-d1cd-414f-9b3d-539deb369ffb)
+![perfil_terminos_condiciones_java](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/95662710/9086b854-7673-453b-9f4e-a64c44a088e0)
 
