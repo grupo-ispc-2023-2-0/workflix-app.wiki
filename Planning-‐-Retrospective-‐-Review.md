@@ -1,8 +1,8 @@
 Planning - Retrospective - Review
 
-### 04/09 - Review-Retrospective - Sprint 0
+### 22/08 - Planning - Sprint 0
 
-**Fecha: 28/08 al 05/09**
+**Fecha: 22/08 al 01/09**
 
 **_Objetivo del Sprint 0_**
 
@@ -14,13 +14,9 @@ Definir tareas dentro de las Historias de Usuario (GITHUB) ej dentro de las ISSU
 
 **Asistentes:**
 
-_Planificación del Sprint 0_
-
 * Scrum Master - Delgado Marcelo
 * Scrum Master - Gómez Mariela Beatriz 
 * Product Owner- Prof. Viviana 
-
-**Nombres de los miembros del equipo de desarrollo:**
 
 _Developers:_ 
 
@@ -33,25 +29,7 @@ _Developers:_
 * López, Erick
 * Lorenti, Valentino
 
-**Retrospectiva del Sprint:0**
 
-* Scrum Master Delgado, Marcelo
-* Scrum Master Gómez Mariela
-
-_Planificación del Sprint 0_ (22/08/2023)
-
-**Nombres de los miembros del equipo de desarrollo:**
-
-_Developers:_
-
-* Diaz Yandira 
-* Gimenez Diego
-* Alvarez Natalia
-* Troncoso Brian
-* Delgado Marcelo 
-* Gómez Mariela 
-* López, Erick
-* Lorenti, Valentino
 
 **Agenda:**
 
@@ -70,12 +48,15 @@ _El equipo estimó el esfuerzo necesario para completar las historias de usuario
 **Compromiso del equipo:**
 
 1. El equipo se comprometió a completar las historias de usuario seleccionadas durante el Sprint 0
-2. La fecha de finalización del Sprint se estableció en 04/09/2023
+2. La fecha de finalización del Sprint se estableció en 01/09/2023
 3. Revisión del Sprint 0
+
+___
+### 04/09 - Review - Sprint 0
 
 **Agenda:**
 
-_Demostración de las funcionalidades completadas._
+_Comentarios sobre los requerimientos completados._
 
 _Obtención de comentarios de developers._
 
@@ -83,17 +64,18 @@ _Revisión de los resultados en comparación con el objetivo del Sprint._
 
 _Desarrollo de la Revisión del Sprint_
 
-**Demostración de las funcionalidades completadas:**
+**Comentarios sobre los requerimientos completados**
 
-_El equipo mostró las funcionalidades desarrolladas durante el Sprint 0 _
+_El equipo mostró las requerimientos desarrollados durante el Sprint 0 _
 
-_El equipo presente proporcionó comentarios sobre las funcionalidades demostradas._
+_El equipo presente proporcionó comentarios sobre las requerimientos desarrollados._
 
 _Revisión de los resultados en comparación con el objetivo del Sprint_
 
 **Se discutió si se alcanzaron los objetivos establecidos al inicio del Sprint 0**
 
-**Retrospectiva del Sprint 0**
+___
+### 04/09 - Retrospective - Sprint 0
 
 **Agenda:**
 
@@ -108,6 +90,21 @@ _Identificación de puntos fuertes:_
 El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 0 identificación de áreas de mejora:
 
 Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
+**¿Qué queremos mejorar?**
+
+El compromiso de algunos integrantes del grupo aún es un tema a mejorar ya que es muy difícil trabajar si no todos se dedican al 100% en el proyecto.
+El compromiso en avisar si no se llega a cumplir con los tiempos de alguna tarea. Es muy importante mantener al equipo informado de cualquier contratiempo que pudiera surgirnos para reasignar las tareas sin perjudicar a los demás miembreos.
+
+**¿Qué hicimos bien?**
+
+Pudimos ayudarnos y colaborar para finalizar algunas tareas que quedaban pendientes.
+La comunicación entre compañeros ha empezado a mejorar, con escucha mas activa.
+La cantidad adecuada de meetings por fin de semana nos ayuda a poder estar al día con las novedades de todo el equipo.
+
+**¿Qué debemos empezar a hacer?**
+
+Asignar las tareas de mayor envergadura a los miembros más comprometidos del equipo para que así no haya contratiempos y se pueda continuar avanzando en el proyecto de manera prolija.
+Seguir reforzando la comunicación. 
 
 **Planificación de acciones para el próximo Sprint:**
 
@@ -115,13 +112,12 @@ _Se acordaron acciones concretas que el equipo implementará en el próximo Spri
 _Este documento proporciona una estructura para registrar y documentar los eventos clave de un Sprint en Scrum: la Planificación, la Revisión y la Retrospectiva. Cada sección incluye una agenda y detalles sobre lo que se discutió y acordó en cada evento. Esto facilita la comunicación y la colaboración dentro del equipo Scrum y brinda una referencia para futuros Sprints._
 
 
-### 12/09 - Review-Retrospective - Sprint 1
+***
 
-**Duración del Sprint 1:  11/09 al 29/09**
+### 04/09 - Planning - Sprint 1
 
-**Planning - Retrospective - Review**
+**Duración del Sprint 1:  02/09 al 29/09**
 
-_Fecha: 11/09 al 29/09_
 
 **Objetivo del Sprint 1**
 
@@ -129,8 +125,8 @@ Crear su propio DER y Modelo relacional para documentar las tablas en la DB.
 Crear un Diagrama de Clases y Casos de Uso para facilitar el modelado en POO.
 Script sql de la base de datos actualizada con las tablas nuevas.
 Actualizar el repositorio grupal, creando una carpeta dentro de la branch
-Diseño de pantallas de Activity
-Se puede presentar maquetación en Figma y principalmente navegabilidad el Proyecto de Android Studio (paso previo sin funcionalidad).
+Diseño de pantallas de Activity, principalmente navegabilidad el Proyecto de Android Studio (paso previo sin funcionalidad).
+(Se puede presentar maquetación en Figma)
 Incluir una pantalla para contacto.
 Incorporar la navegabilidad de la aplicación completa
 Subirla al repo grupal, con GIT , en una branch por desarrollador para que cada uno tenga una copia. Luego crear una branch feature, para realizar nuestros cambios que no se encuentran aún en condiciones de incorporarse a la branch develop.
@@ -142,8 +138,6 @@ Pueden activar en GitHub la opción WIKI para reflejar avances individuales y de
 * Scrum Master - Delgado Marcelo
 * Scrum Master - Gómez Mariela Beatriz
 * Product Owner- Prof. Viviana
-
-_Nombres de los miembros del equipo de desarrollo:_
 
 **Developers:**
 
@@ -172,23 +166,4 @@ _Nombres de los miembros del equipo de desarrollo:_
 * La gran mayoria de los miembros del equipo pudo asistir a esta meeting. Mejoró la comunicación y dinámica de trabajo en el equipo.
 * Se repartieron entre los integrantes del grupo las tareas a realizar en el sprint 1.
 
-**Sprint Retrospective**
-
-**¿Qué queremos mejorar?**
-
-El compromiso de algunos integrantes del grupo aún es un tema a mejorar ya que es muy difícil trabajar si no todos se dedican al 100% en el proyecto.
-El compromiso en avisar si no se llega a cumplir con los tiempos de alguna tarea. Es muy importante mantener al equipo informado de cualquier contratiempo que pudiera surgirnos para reasignar las tareas sin perjudicar a los demás miembreos.
-
-**¿Qué hicimos bien?**
-
-Pudimos ayudarnos y colaborar para finalizar algunas tareas que quedaban pendientes.
-La comunicación entre compañeros ha empezado a mejorar, con escucha mas activa.
-La cantidad adecuada de meetings por fin de semana nos ayuda a poder estar al día con las novedades de todo el equipo.
-
-**¿Qué debemos empezar a hacer?**
-
-Asignar las tareas de mayor envergadura a los miembros más comprometidos del equipo para que así no haya contratiempos y se pueda continuar avanzando en el proyecto de manera prolija.
-Seguir reforzando la comunicación. 
-
-
-
+___
