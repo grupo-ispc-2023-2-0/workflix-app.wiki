@@ -60,7 +60,7 @@ _Obtención de comentarios de developers._
 
 _Revisión de los resultados en comparación con el objetivo del Sprint._
 
-_Desarrollo de la Revisión del Sprint_
+**_Desarrollo de la Revisión del Sprint_**
 
 **Comentarios sobre los requerimientos completados**
 
@@ -168,7 +168,7 @@ ___
 * _Revisión de los resultados en comparación con el objetivo del Sprint._
 * _Desarrollo de la Revisión del Sprint_
 
-Desarrollo:
+_**Desarrollo:**_
 Se crearon las activities necesarias, se hizo la conexión de las mismas para darle navegabilidad, tanto mediante botones como a través del AndroidManifest. Se confeccionaron los diagramas pedidos y se completó la documentación. También se agregaron, en un anexo, las capturas del código de las activities realizadas.  Completamos, en un 90%, los requerimiento solicitados para este sprint.
  
 [**Video Demo navegabilidad**](https://youtu.be/kohV1v1Sd_Y?feature=shared)
@@ -182,7 +182,7 @@ ___
 * _Identificación de áreas de mejora._
 * _Planificación de acciones para el próximo Sprint._
 
-**Desarrollo:**
+**Desarrollo Retrospectivia Sprint 1:**
 
 _Identificación de puntos fuertes:_
 
@@ -228,7 +228,7 @@ Requerimientos del Incremento del producto:
 1. Video grupal de todas las funcionalidades de la aplicación.
 1. OPCIONALES: aplicación publicada. 
 
-**Asistentes: Planificación del Sprint 1**
+**Asistentes: Planificación del Sprint 2**
 
 * Delgado Marcelo
 * Diaz Yandira
@@ -246,5 +246,5 @@ Requerimientos del Incremento del producto:
 * Estimación de esfuerzo y definición de criterios de aceptación.
 * Compromiso del equipo.
 
-**_Desarrollo:_**
+**_Desarrollo de la Planificación del Sprint 2:_**
 Para este sprint debemos revisar lo hecho, buscar si hay fallas y corregirlas. Completar todas las tareas que hayan quedado pendientes del sprint anterior. Las tareas propias de este sprint son aquellas que tienen en su título "funcionalidad" (todas las que se encuentran en To Do). Cada uno se asignará la tarea que puede realizar, si una tarea es muy grande, se la puede dividir en sub-tareas. Si luego de tres días de asignada la tarea no hay avances, se evaluará la posibilidad de reasignarla. Para esta etapa trabajaremos por rama de tarea, una vez subida y completada la tarea, la rama se borra. Siempre que subimos algo al repositorio se hace desde una rama y se solicita pull request para que _**otro apruebe**_ (no se aprueba uno mismo el pull request). Diez días antes (17/10) debemos tener realizado toda la conexión con el backend, para así tener unos días para revisar errores y tareas menores. Es muy importante que, diariamente, comuniquemos al equipo en que estamos y que dificulltades surgen a través de la Daily.
