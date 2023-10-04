@@ -1,6 +1,6 @@
 Planning - Retrospective - Review
 
-### 22/08 - Planning - Sprint 0
+## 22/08 - Planning - Sprint 0
 
 **Fecha: 22/08 al 01/09**
 
@@ -23,9 +23,7 @@ _Developers:_
 * Diaz Yandira 
 * Gimenez Diego
 * Alvarez Natalia
-* Troncoso Brian
-* Delgado Marcelo 
-* Gómez Mariela 
+* Troncoso Braian
 * López, Erick
 * Lorenti, Valentino
 
@@ -79,9 +77,9 @@ ___
 
 **Agenda:**
 
-_Identificación de puntos fuertes._
-_Identificación de áreas de mejora._
-_Planificación de acciones para el próximo Sprint._
+* _Identificación de puntos fuertes._
+* _Identificación de áreas de mejora._
+* _Planificación de acciones para el próximo Sprint._
 
 **Desarrollo de la Retrospectiva del Sprint:**
 
@@ -114,7 +112,7 @@ _Este documento proporciona una estructura para registrar y documentar los event
 
 ***
 
-### 04/09 - Planning - Sprint 1
+## 04/09 - Planning - Sprint 1
 
 **Duración del Sprint 1:  02/09 al 29/09**
 
@@ -137,16 +135,13 @@ Pueden activar en GitHub la opción WIKI para reflejar avances individuales y de
 
 * Scrum Master - Delgado Marcelo
 * Scrum Master - Gómez Mariela Beatriz
-* Product Owner- Prof. Viviana
 
 **Developers:**
 
 * Diaz Yandira
 * Gimenez Diego
 * Alvarez Natalia
-* Troncoso Brian
-* Delgado Marcelo
-* Gómez Mariela
+* Troncoso Braian
 * López, Erick
 * Lorenti, Valentino
 
@@ -165,5 +160,92 @@ Pueden activar en GitHub la opción WIKI para reflejar avances individuales y de
 * Se hizo un repaso de las tareas pendientes y se estipularon fechas límites a fin de terminar con tiempo el sprint 1
 * La gran mayoria de los miembros del equipo pudo asistir a esta meeting. Mejoró la comunicación y dinámica de trabajo en el equipo.
 * Se repartieron entre los integrantes del grupo las tareas a realizar en el sprint 1.
+* Nos propusimos terminar el sprint el 27/09
 
 ___
+### 30/09 - Review - Sprint 1
+**Agenda:**
+
+* _Comentarios sobre los requerimientos completados._
+* _Obtención de comentarios de del equipo_
+* _Revisión de los resultados en comparación con el objetivo del Sprint._
+* _Desarrollo de la Revisión del Sprint_
+
+Desarrollo:
+Se crearon las activities necesarias, se hizo la conexión de las mismas para darle navegabilidad, tanto mediante botones como a través del AndroidManifest. Se confeccionaron los diagramas pedidos y se completó la documentación. También se agregaron, en un anexo, las capturas del código de las activities realizadas.  Completamos, en un 90%, los requerimiento solicitados para este sprint.
+ 
+[**Video Demo navegabilidad**](https://youtu.be/kohV1v1Sd_Y?feature=shared)
+
+___
+### 30/09 - Retrospective - Sprint 1
+
+**Agenda:**
+
+* _Identificación de puntos fuertes._
+* _Identificación de áreas de mejora._
+* _Planificación de acciones para el próximo Sprint._
+
+**Desarrollo:**
+
+_Identificación de puntos fuertes:_
+
+El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 1 identificación de áreas de mejora:
+Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
+
+* **¿Qué queremos mejorar?**
+La comunicación dentro del equipo, tanto de las dificultades como de las dudas que surjan
+La participación activa de todos los miembros del equipo.
+Aprender a trabajar en equipo y no hacer solo lo mínimo indispensable para que otros se ocupen.
+
+* **¿Qué hicimos bien?**
+Algunos miembros del equipo se pusieron el proyecto al hombro y sacaron adelante el sprint.
+
+* **¿Qué debemos empezar a hacer?**
+Comunicar las dificultades y trabas que vayan surgiendo.
+Hacernos cargo de que estamos trabajando en equipo y que lo que cada uno deje de hacer lo tendrá que realizar otro miembro del equipo, sobrecargando de responsabilidades a otros.
+Asignarnos tareas que podamos realizar. Si la tarea es muy grande, dividirla en subtareas
+
+* **Planificación de acciones para el próximo Sprint:**
+Cada uno se asignará la tarea que crea que puede llevar adelante. Se evaluará si hay avances con respecto a las tareas asignadas y si no los hay, se asignará esa tarea a quien pueda realizarla.
+Diariamente comentaremos con el grupo en que estamos y que vamos a hacer con respecto al proyecto a través de la Daily que se encuentra en la sección Discussions.
+Intecionaremos para poner en conocimiento al conjunto si surjen inconvenientes, dudas, dificultades, etc
+
+
+
+___
+## 30/09 - Planning - Sprint 2
+
+**Duración del Sprint 1:  30/09 al 27/10**
+
+
+**Objetivo del Sprint 1**
+
+Requerimientos del Incremento del producto: 
+
+1. Funcionalidades completas (diseño y desarrollo integrado)
+1. CRUD básico funcional, uno para productos/servicios y otro para clientes/usuarios.
+1. Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki.
+1. Actualizado todo el proyecto en GitHub como respaldo 
+1. Demo final en video con participación de todo el equipo describiendo todas las funcionalidades.
+1. Exportar la aplicación en un archivo para poder probarlo y subirla a GitHub
+1. Video grupal de todas las funcionalidades de la aplicación.
+1. OPCIONALES: aplicación publicada. 
+
+**Asistentes: Planificación del Sprint 1**
+
+* Delgado Marcelo
+* Diaz Yandira
+* Gimenez Diego
+* Alvarez Natalia
+* Troncoso Brian
+* Delgado Marcelo
+* López, Erick
+* Lorenti, Valentino
+
+**Agenda:**
+
+* Revisión del backlog del producto.
+* Selección de elementos del backlog para el Sprint 2
+* Estimación de esfuerzo y definición de criterios de aceptación.
+* Compromiso del equipo.
+* Desarrollo de la Planificación del Sprint:
