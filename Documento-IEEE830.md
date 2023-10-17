@@ -1,4 +1,4 @@
-[Ver en drive](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit)
+[Ver en drive](https://docs.google.com/document/d/1I1g5_PcCymdnKLvMFWm4R5YvXEHRCQae/edit{:target="_blank"})
 ***
 
 ### </div><br /><br /><br /><br /></b>Especificación de requisitos de software
