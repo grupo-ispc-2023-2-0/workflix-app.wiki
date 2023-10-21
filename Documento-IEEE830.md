@@ -23,6 +23,7 @@
 | ---- | ---- | ---- | ---- |
 | 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
 | 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
+| 2023/10/20 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se cambia cliente por visitante  | 
 
 
 ### </div><br /><br /></b>
@@ -66,7 +67,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 
 > ## 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes/clientes. La presente aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
+El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes de la plataforma. La presente aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
 
 > ## 1.2 Alcance
 
@@ -81,8 +82,8 @@ El sistema permitirá, además, al usuario Administrador dar de baja al usuario 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
 > ## 1.3 Limitaciones
-* El usuario cliente no podrá darse de alta o iniciar sesión en la aplicación.
-* El usuario cliente solo se podrá contactar con el usuario profesional por fuera de la aplicación.
+* Solo podrán darse de alta o iniciar sesión en la aplicación los usuarios Profesionales.
+* El usuario visitante solo se podrá contactar con el usuario Profesional por fuera de la aplicación.
 * El sistema no soportará pasarela de pago.
 * El sistema no se responsabilizará por operaciones realizadas a partir del contacto entre usuarios.
 
@@ -112,7 +113,7 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | RNF | Requerimiento No Funcional |
 | FTP | Protocolo de Transferencia de Archivos |
 | Administrador | Persona que utilizará el sistema para gestionar bajas de profesionales|
-| Cliente | Persona que utilizará el sistemas para ver catálogo de profesionales |
+| Visitante | Persona que utilizará el sistemas para ver catálogo de profesionales |
 | Profesional | Persona que utilizará el sistema para ofrecer sus servicios |
 
 
@@ -129,13 +130,13 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 > ## 1.7 Resumen
 Este documento consta de 3 (tres) secciones. Esta sección es la Introducción y proporciona una visión general de la ERS. En la sección 2 se da una descripción general del sistema, con el fin de conocer la perspectiva del producto, las características de los usuarios, restricciones, supuestos y dependencias que afectan al desarrollo, sin entrar en excesivos detalles. En la sección 3 se definen los requisitos específicos que debe satisfacer el sistema, detalle de historias de usuarios (US) y de los diferentes Sprint.
 
-WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezcan sus servicios de mantenimiento domiciliario y los usuarios clientes puedan elegir, de acuerdo a la información brindada, entre una amplia gama de profesionales.
+WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezcan sus servicios de mantenimiento domiciliario y los usuarios visitantes puedan elegir, de acuerdo a la información brindada, entre una amplia gama de profesionales.
 
 ### </div><br /><br /></b>
 # 2. Descripción general
 
 > ## 2.1 Perspectiva del producto
-El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios profesionales. Los usuarios clientes podrán tener información de los profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
+El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios Profesionales. Los usuarios visitantes podrán tener información de los Profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
 
 >> **Especificaciones:**
 
@@ -159,12 +160,12 @@ Uso eficiente de la batería y datos móviles.
 _Seguridad:_
 
 Protección de datos personales y sensibles de los usuarios.
-Implementación de medidas de seguridad, como autenticación segura y cifrado de datos.
+Implementación de medidas de seguridad, como autenticación segura y cifrado de contraseña.
 Protección contra posibles vulnerabilidades y ataques.
 
 _Compatibilidad y escalabilidad:_
 
-Por el momento la aplicación solo tendrá compatibilidad con sistema Android.
+Por el momento la aplicación solo tendrá compatibilidad con sistema Android 7.0 o superior.
 Se prevee  la escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades y plataformas.
 
 _Monetización:_
@@ -188,20 +189,20 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 | Tipo de usuario | Formación | Actividades |
 | --------------- | --------- | -------------------------------------------------------------------------------------------|
 | Administrador | Manejo de herramientas informáticas | Control y manejo del sistema en general, alta, baja y modificación de Profesionales. |
-| Cliente | Manejo de aplicaciones móviles | Observar servicios y profesionales disponibles. Ponerse en contacto con usuarios proveedores de servicios. |
+| Visitante | Manejo de aplicaciones móviles | Observar servicios y profesionales disponibles. Ponerse en contacto con usuarios proveedores de servicios. |
 | Profesional | Manejo de aplicaciones móviles | Darse de alta e iniciar sesión. Modificación de datos personales y de servicios que brinda. |
 
 
 > ## 2.3 Restricciones
 * Interfaz para ser usada con internet (solamente).
-* Lenguajes y tecnologías en uso: Android, Java, Firebase y/o MySQL.
+* Lenguajes y tecnologías en uso: Android, Java, SprinBoot y/o MySQL.
 * El sistema se diseñará según un modelo cliente/servidor.
 * El sistema deberá tener un diseño e implementación sencillos.
 * No se contemplan operaciones paralelas por fuera de las descriptas en el sistema.
 
 > ## 2.5 Suposiciones y dependencias
 * Se asume que los requisitos aquí descritos son estables
-* Los equipos en los que se vaya a ejecutar el sistema deben cumplir los requisitos antes indicados para garantizar una ejecución correcta de la misma
+* Los equipos en los que se vaya a ejecutar el sistema deben cumplir los requisitos antes indicados para garantizar una ejecución correcta de la misma.
 
 
 		
@@ -212,12 +213,12 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 > ## 3.1 Product Backlog
 
 
-* #US01: Como Usuario Cliente me gustaría encontrar profesionales que ofrezcan servicios de mantenimiento domiciliario para elegir entre varias opciones.
-* #US02: Como Usuario Cliente quiero poder buscar profesionales o filtrarlos por categorías para encontrar más rápido el servicio que necesito.
-* #US03: Como Usuario Cliente una vez elegido el profesional quisiera tener la posibilidad de acceder a más detalles sobre el mismo para contratarlo.
-* #US04: Como Usuario Cliente me gustaría tener un botón para que me redireccione directamente al whatsapp del profesional para contactarlo.
-* #US05: Como Usuario Cliente me gustaría poder calificar a los profesionales de acuerdo a la prestación del servicio que me brindaron para que otros usuarios puedan tener referencias.
-* #US06: Como Usuario Cliente me gustaría que en la aplicación se muestre el precio o presupuesto mínimo de trabajo para decidir si contactarlo o no al profesional.
+* #US01: Como Usuario Visitante me gustaría encontrar profesionales que ofrezcan servicios de mantenimiento domiciliario para elegir entre varias opciones.
+* #US02: Como Usuario Visitante quiero poder buscar profesionales o filtrarlos por categorías para encontrar más rápido el servicio que necesito.
+* #US03: Como Usuario Visitante una vez elegido el profesional quisiera tener la posibilidad de acceder a más detalles sobre el mismo para contratarlo.
+* #US04: Como Usuario Visitante me gustaría tener un botón para que me redireccione directamente al whatsapp del profesional para contactarlo.
+* #US05: Como Usuario Visitante me gustaría poder calificar a los profesionales de acuerdo a la prestación del servicio que me brindaron para que otros usuarios puedan tener referencias.
+* #US06: Como Usuario Visitante me gustaría que en la aplicación se muestre el precio o presupuesto mínimo de trabajo para decidir si contactarlo o no al profesional.
 * #US07: Como Usuario Profesional me gustaría poder Registrarme en la aplicación para ofrecer mis servicios.
 * #US08: Como Usuario Profesional, una vez Registrado, me gustaría poder iniciar sesión para acceder a la página.
 * #US09: Como Usuario Profesional me gustaría poder acceder a mi perfil profesional para revisar mis datos.
@@ -238,7 +239,7 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | **RF01** | Catálogo  de profesionales | Ver opciones de profesionales que ofrecen servicios | Plantilla con los profesionales que ofrecen sus servicios | RNF01 - RNF02 - RNF03 - RNF04 | Media |
 | **RF02** | Registrar usuarios | Los usuarios Profesionales deberán registrarse para poder ofrecer sus servicios | El sistema permitirá al usuario Administrador registrarse. Mediante formulario de registración el usuario debe suministrar datos como: Nombre, Apellido, E-mail, Usuario, Password, etc | RNF01 - RNF02 - RNF03 - RNF04 - RNF05 - RNF07 | Alta |
-| **RF03** | Autenticar usuarios | Los usuarios deberán identificarse para acceder al sistema| El sistema podrá ser consultado por cualquier usuario dependiendo su nivel de accesibilidad. | RNF01 - RNF02 - RNF04 - RNF05 - RNF06 - RNF07 | Alta |
+| **RF03** | Autenticar usuarios | Los usuarios Profesionales deberán identificarse para acceder al sistema| El sistema podrá ser consultado por cualquier usuario dependiendo su nivel de accesibilidad. | RNF01 - RNF02 - RNF04 - RNF05 - RNF06 - RNF07 | Alta |
 | **RF04** | Perfil | Los usuarios Profesionales podrán acceder a su perfil | El sistema permitirá que los usuarios Profesionales accedan a su perfil para ver, agregar o modificar información. | RNF01 - RNF02 - RNF05 -RNF07 | Media/Alta |
 | **RF05** | Recuperar contraseña | El usuario Profesional podrá solicitar una nueva contraseña en caso de olvidarla | Se brindará un formulario de recuperación de contraseña en caso de necesitarlo. | RNF01 - RNF02 - RNF03 - RNF05 - RNF07 | Alta |
 | **RF06** | Filtro | El sistema permitirá al usuario  buscar por categoría profesional | Se podrá buscar profesional por rama (plomero, albañil, gasista, etc) | RNF01 - RNF02 | Baja |
