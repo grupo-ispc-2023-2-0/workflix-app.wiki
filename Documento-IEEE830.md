@@ -23,7 +23,7 @@
 | ---- | ---- | ---- | ---- |
 | 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
 | 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
-| 2023/10/20 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se cambia cliente por visitante  | 
+| 2023/10/20 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se cambia cliente por visitante - Modidicación en perspectiva del producto | 
 
 
 ### </div><br /><br /></b>
@@ -136,7 +136,14 @@ WorkflixApp es una aplicación móvil para que los usuarios Profesionales ofrezc
 # 2. Descripción general
 
 > ## 2.1 Perspectiva del producto
-El sistema será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets con sistema Android, lo que permitirá su utilización de forma rápida y eficaz. Contendrá registración y autenticación para los usuarios Profesionales. Los usuarios visitantes podrán tener información de los Profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
+
+WorkflixApp es una aplicación nativa de Android, desarrollada como proyecto para la materia de Aplicaciones Móviles del Instituto Superior Politécnico de Córdoba (ISPC). Será un producto diseñado para ser utilizado en teléfonos inteligentes y tablets, lo que permitirá su utilización de forma rápida y eficaz.
+
+Esta aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
+
+WorkflixApp es una aplicación que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan darse de alta, modificar su perfil y agregar servicios. Los usuarios visitantes podrán tener información de los Profesionales que se ofrecen y podrán contactarse con ellos por fuera de la aplicación.
+
+[Web proyecto workflix](https://workflix.com.ar)
 
 >> **Especificaciones:**
 
