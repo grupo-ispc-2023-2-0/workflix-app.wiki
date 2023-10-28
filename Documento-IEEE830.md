@@ -24,6 +24,7 @@
 | 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
 | 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
 | 2023/10/20 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se cambia cliente por visitante - Modidicación en perspectiva del producto | 
+| 2023/10/27 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se agrega contenido en Sprint 2 |
 
 
 ### </div><br /><br /></b>
@@ -288,10 +289,10 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 | Nro de sprint     | 2                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    |  |
-| Responsabilidades |  |
-| Calendario        | CIERRE: 23/10 /2023                                                                                     |
-|Inconvenientes:    |  |
+| Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / |
+| Responsabilidades | Funcionalidades completas (diseño y desarrollo integrado). CRUD básico funcional, uno para productos/servicios y otro para clientes/usuarios. Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. --> Dejar Issues cerradas si se finalizaron. Agregar Notas Aclaratorias o Anexos, si fuese necesario. Actualizado todo el proyecto en GitHub, como respaldo del proyecto: Exportar la aplicación en un archivo para poder probarlo y subirla a GitHub. Demo final Video grupal con participación de todo el equipo describiendo todas las funcionalidades de la aplicación.TESTING: 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side) |
+| Calendario        | CIERRE: 29/10 /2023                                                                                     |
+|Inconvenientes:    | Poca o nula participacion de algunos miembros del equipo |
 
 -------------------------------------------------------------------------------------------------------------------------------
 
