@@ -6,5 +6,9 @@
 | CP2 | Ingresar a WorkflixApp como profesional | 2 | Ingresar a WorkflixApp y presionar Ofrecer Servicios | Tener instalda la aplicación WorkflixApp para Android | Presionar botón Ofrecer Servicios | La aplicación debe dirigirse a la pantalla de Login | |
 | CP3 | Ver Menú Desplegable | 3 | Ingresar a WorkflixApp y presionar menú desplegable | Tener instalada la aplicación WorkfixApp para Android | Presionar el botón de menú (tres líneas) que se encuentra en la esquina superior izquierda | Se debe desplegar un menú con opciones de navegabilidad | |
 
+## Video de Accesibilidad
+
+## Link: https://youtube.com/shorts/BTqrAS-Wtgo
+
 
 
