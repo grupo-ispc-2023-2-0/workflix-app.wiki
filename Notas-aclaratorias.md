@@ -43,6 +43,6 @@ se deba presionar el icono de run que debe aparecer en verde en la parte superio
 
 Una vez realizados estos pasos se crea la base de datos, si no existe, y se establece la conexión entre el frontend y el backend.
 <br></br>
-Luego de que se corre la aplicación el usuario se puede dar de alta en la aplicación y estos datos se guardan en la base de datos. Una vez registrado, se puede loguear, editar perfil, cambiar foto, descripción y servicio que presta.
+Luego de que se corre la aplicación el usuario se puede dar de alta y los datos se guardarán en la base de datos. Una vez registrado, se puede loguear, editar perfil, cambiar foto, descripción y servicio que presta.
 También se puede crear un usuario y luego hacerlo administrador desde la base de datos (valor 1 en is_admin) para poder visualizar el dashboard de admistrador y desde allí realizar el CRUD tanto de usuarios profesionales como de servicios.
 
