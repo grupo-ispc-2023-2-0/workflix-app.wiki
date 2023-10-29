@@ -3,6 +3,7 @@
 El repositorio consta de tres carpetas: documentos, workflix y backend.
 
 **Carpeta documentos:**
+
 Dentro de esta carpeta se encuentra el Documento IEEE830, los diagramas, una carpeta Testing (con lo solicitado para el sprint 2), una carpeta de imágenes.
 
 **Carpeta workflix:**
@@ -25,6 +26,23 @@ _Ruta Register.java: workflix/app/src/main/java/tec/ispc/workflix/views/ui/regis
 
 **Carpeta backend:**
 
-En esta carpeta se encuentra todo el código de backend realizado con Springboot.
-...\workflix-app\backend\workflix\src\main\resources
+En esta carpeta se encuentra todo el código de backend realizado con Springboot.<br></br>
+<br></br>
+Para hacer correr la base de datos:
+<br></br>
+1.- En el archivo application.properties con la ruta ..\workflix-app\backend\workflix\src\main\resources\application.properties
+en lugar de "acavatupass", se debe cambiar por la contraseña correspondiente a la base de datos propia.
+
+![image](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/106571110/6a914698-a2c9-41ce-882b-28aa06c5342d)
+
+2. En el archivo WorkflixApplication.java con la ruta: ..\workflix-app\backend\workflix\src\main\java\com\tec\workflix\WorkflixApplication.java
+<br></br>
+se deba presionar el icono de run que debe aparecer en verde en la parte superior del IDE, como se ve en la siguiente imagen.
+
+![image](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/106571110/2389fa11-6ae7-4c98-882d-6f508d5fa176)
+
+Una vez realizados estos pasos se crea la base de datos, si no existe, y se establece la conexión entre el frontend y el backend.
+<br></br>
+Luego de que se corre la aplicación el usuario se puede dar de alta en la aplicación y estos datos se guardan en la base de datos. Una vez registrado, se puede loguear, editar perfil, cambiar foto, descripción y servicio que presta.
+También se puede crear un usuario y luego hacerlo administrador desde la base de datos (valor 1 en is_admin) para poder visualizar el dashboard de admistrador y desde allí realizar el CRUD tanto de usuarios profesionales como de servicios.
 
