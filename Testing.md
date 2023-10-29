@@ -13,7 +13,7 @@
 
 ## Prueba en sellenium:
 
-El archivo .side se encuentra en una carpeta llamada Testing, dentro de la carpeta documentación
+El archivo .side se encuentra en una carpeta llamada Testing, dentro de la carpeta documentos
 
 
 
