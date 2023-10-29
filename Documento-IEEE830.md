@@ -24,7 +24,7 @@
 | 2023/09/05 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se comienza con la construcción de la documentación. Se redactan historias de usuarios. Se agregan requerimientos funcionales y no funcionales. Se completa cuadro de Sprint 0 |
 | 2023/09/29 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se completa cuadro de Sprint 1 (tareas, responsabilidades, etc.). Se corrigen errores en la redacción. Se agregan tareas al Sprint 1  | 
 | 2023/10/20 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se cambia cliente por visitante - Modidicación en perspectiva del producto | 
-| 2023/10/27 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se agrega contenido en Sprint 2 |
+| 2023/10/27 | ALVAREZ, Natalia Beatriz; DELGADO, Marcelo; DÍAZ, Yandira; GIMÉNEZ, Diego Fabián; GÓMEZ, Mariela Beatriz; LÓPEZ, Erick; LORENTI, Valentino; TRONCOSO, Braian | Alvarez, Natalia | Se agrega contenido en Sprint 2 -Se completa cuadro Sprint 2 (tareas, historias de usuarios, etc).  - Se agrega contenido.a alcance y a propósito |
 
 
 ### </div><br /><br /></b>
@@ -273,22 +273,22 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 |-------------------|------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** - #TK00 |
 | Responsabilidades | Definir Proyecto. Definir Scrum Master inicial y registrar cada integrante faltante dentro del repositorio a trabajar. Revisar documentación IEEE830 si está completa y retomar desde allí para esta nueva etapa seguir documentando los avances. Delinear el trabajo del grupo. Crear historias de usuarios. |
-| Calendario        | CIERRE: 05/09 /2023                                                                                     |
+| Calendario        | CIERRE: 05/09/2023                                                                                     |
 |Inconvenientes:    | Dificultades para coincidir en horario para juntarnos. |
 
 | Nro de sprint     | 1                                                                                                       |
 |-------------------|--------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / #TK18 a #TK26, #TK28, #TK29, #TK31, #TK33, #TK34, #TK36, #TK38, #TK40. #TK42, #TK44, #TK46, #TK48 a #TK59 |
 | Responsabilidades | Crear Diagramas (casos de uso, clases, DER, relacional. Crear script de base de datos. Documentar avances. Maquetación en Android Studio de la aplicación. Incorporar navegabilidad completa sin funcionalidad.  |
-| Calendario        | CIERRE: 29/09 /2023                                                                                     |
+| Calendario        | CIERRE: 29/09/2023                                                                                     |
 |Inconvenientes:    | Poca claridad en los enunciados de los requerimientos del sprint. Poca participación de algunos miembros |
 
 | Nro de sprint     | 2                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
 | Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / #TK01 a #TK09, #TK11 a #TK17, #TK25, #TK27. #TK29, #TK30, #TK32, #TK34, #TK35, #TK38, #TK39, #TK41, #TK43, #TK45, #TK47, #TK49 a #TK51, #TK53, #TK60 a #TK91, #TK93, #TK95, #TK98, #TK100 a #TK102, #TK104 a #TK120. |
 | Responsabilidades | Funcionalidades completas (diseño y desarrollo integrado). CRUD básico funcional, uno para productos/servicios y otro para clientes/usuarios. Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. --> Dejar Issues cerradas si se finalizaron. Agregar Notas Aclaratorias o Anexos, si fuese necesario. Actualizado todo el proyecto en GitHub, como respaldo del proyecto: Exportar la aplicación en un archivo para poder probarlo y subirla a GitHub. Demo final Video grupal con participación de todo el equipo describiendo todas las funcionalidades de la aplicación.TESTING: 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side) |
-| Calendario        | CIERRE: 29/10 /2023                                                                                     |
-|Inconvenientes:    | Poca o nula participacion de algunos miembros del equipo - Entrega de tareas asignadas demoradas |
+| Calendario        | CIERRE: 29/10/2023                                                                                     |
+|Inconvenientes:    | Poca o nula participación de algunos miembros del equipo - Entrega de tareas asignadas demoradas |
 
 -------------------------------------------------------------------------------------------------------------------------------
 
