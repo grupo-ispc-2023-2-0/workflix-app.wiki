@@ -68,7 +68,7 @@ Este documento es una Especificación de Requisitos de Software (ERS) para el Si
 
 > ## 1.1 Propósito
 
-El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes de la plataforma. La presente aplicación se realiza como una extensión de la aplicación web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
+El presente documento tiene como propósito definir las especificaciones funcionales, para el desarrollo de una aplicación móvil que permitirá que trabajadores de mantenimiento y servicios (plomeros, pintores, albañiles, etc) puedan  darse de alta, modificar su perfil y agregar servicios. A su vez podrán ser contactados, por fuera de la plataforma, por los visitantes de la misma. El propósito de la presente aplicación es beneficiar a los usuarios con una una ampliación de la página web de [Workflix](https://github.com/grupo-ispc-2023/workflix).
 
 > ## 1.2 Alcance
 
@@ -78,7 +78,7 @@ La aplicación funcionará como mediador entre quien ofrece un servicio domésti
 
 El sistema permitirá al usuario Profesional darse de alta en la aplicación, así como iniciar sesión,  modificar datos personales y profesionales.
 
-El sistema permitirá, además, al usuario Administrador dar de baja al usuario Profesional si este no resperata las normas de ética y buenas costumbres.
+El sistema permitirá, además, al usuario Administrador dar de baja al usuario Profesional si este no respetara las normas de ética y buenas costumbres.
 
 El solo hecho de utilizar el sistema debería ser suficiente para darle credibilidad al sitio.
 
@@ -112,7 +112,8 @@ El solo hecho de utilizar el sistema debería ser suficiente para darle credibil
 | ERS | Especificación de Requisitos Software |
 | RF | Requerimiento Funcional |
 | RNF | Requerimiento No Funcional |
-| FTP | Protocolo de Transferencia de Archivos |
+| US | Historias de usuarios |
+| TK | Tareas realizadas |
 | Administrador | Persona que utilizará el sistema para gestionar bajas de profesionales|
 | Visitante | Persona que utilizará el sistemas para ver catálogo de profesionales |
 | Profesional | Persona que utilizará el sistema para ofrecer sus servicios |
@@ -175,11 +176,6 @@ _Compatibilidad y escalabilidad:_
 
 Por el momento la aplicación solo tendrá compatibilidad con sistema Android 7.0 o superior.
 Se prevee  la escalabilidad para manejar un aumento en el número de usuarios o la adición de nuevas funcionalidades y plataformas.
-
-_Monetización:_
-
-Estrategia de monetización clara, a través de un porcentaje por cada venta de servicio.
-Ofrecer opciones que no molesten a los usuarios o interfieran con la experiencia de uso.
 
 _Actualizaciones y mantenimiento:_
 
@@ -289,10 +285,10 @@ Cumplimiento de políticas de tienda de aplicaciones (Google Play).
 
 | Nro de sprint     | 2                                                                                                       |
 |-------------------|---------------------------------------------------------------------------------------------------------|
-| Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / |
+| Sprint Backlog    | **#US01, #US02, #US03, #US04, #US05, #US06, #US07, #US08, #US09, #US10, #US11, #US12, #US13, #US14, #US15, #US16, #US17** / #TK01 a #TK09, #TK11 a #TK17, #TK25, #TK27. #TK29, #TK30, #TK32, #TK34, #TK35, #TK38, #TK39, #TK41, #TK43, #TK45, #TK47, #TK49 a #TK51, #TK53, #TK60 a #TK91, #TK93, #TK95, #TK98, #TK100 a #TK102, #TK104 a #TK120. |
 | Responsabilidades | Funcionalidades completas (diseño y desarrollo integrado). CRUD básico funcional, uno para productos/servicios y otro para clientes/usuarios. Actualizar documentación IEEE830 - tablero Kanban (project) y Wiki. --> Dejar Issues cerradas si se finalizaron. Agregar Notas Aclaratorias o Anexos, si fuese necesario. Actualizado todo el proyecto en GitHub, como respaldo del proyecto: Exportar la aplicación en un archivo para poder probarlo y subirla a GitHub. Demo final Video grupal con participación de todo el equipo describiendo todas las funcionalidades de la aplicación.TESTING: 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side) |
 | Calendario        | CIERRE: 29/10 /2023                                                                                     |
-|Inconvenientes:    | Poca o nula participacion de algunos miembros del equipo |
+|Inconvenientes:    | Poca o nula participacion de algunos miembros del equipo - Entrega de tareas asignadas demoradas |
 
 -------------------------------------------------------------------------------------------------------------------------------
 
