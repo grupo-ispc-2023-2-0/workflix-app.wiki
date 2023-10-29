@@ -8,7 +8,12 @@
 
 ## Video de Accesibilidad
 
-## Link: https://youtube.com/shorts/BTqrAS-Wtgo
+[Link a video](https://youtube.com/shorts/BTqrAS-Wtgo)
+
+
+## Prueba en sellenium:
+
+El archivo .side se encuentra en una carpeta llamada Testing, dentro de la carpeta documentación
 
 
 
