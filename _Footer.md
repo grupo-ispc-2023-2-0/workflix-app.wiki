@@ -1,7 +1,3 @@
-# Presentación Grupal Cierre Sprint 2: 
+# Demo Sprint 1:
 
-## https://youtu.be/gzRE61qzoVY
-
-# Demo Funcional Sprint 2:
-
-## https://youtu.be/_YPBTWhqj3Q
+## https://www.youtube.com/watch?v=kohV1v1Sd_Y
