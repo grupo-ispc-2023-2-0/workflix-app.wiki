@@ -259,9 +259,9 @@ ___
 * _Desarrollo de la Revisión del Sprint_
 
 _**Desarrollo:**_
-Se modificaron los diagramas de acuerdo a las correcciones pedidas y de acuerdo a como quedó finalmente la base de datos. Se creó   Completamos, en un 90%, los requerimiento solicitados para este sprint.
+Se modificaron los diagramas de acuerdo a las correcciones pedidas y de acuerdo a como quedó finalmente la base de datos. Se llevó adelante la funcionalidad de las aplicaciones. Se implementó todo el backend mediante sprinboot. Se realizó la conexion entre el frontend y el backend para obtener los datos de los usuarios registrados y mostrarlo en pantalla. Los datos se obtienen en perfil, catálogo y vista ampliada. Se mejoraron las vistas de registración y login para implementar la accesibilidad. Se ha completado la mayoría de los requerimiento solicitados para este sprint.
  
-[**Video Demo navegabilidad**](https://youtu.be/kohV1v1Sd_Y?feature=shared)
+[**Video Demo navegabilidad**](https://www.youtube.com/watch?v=_YPBTWhqj3Q)
 
 ___
 ### 29/10 - Retrospective - Sprint 2
@@ -270,32 +270,29 @@ ___
 
 * _Identificación de puntos fuertes._
 * _Identificación de áreas de mejora._
-* _Planificación de acciones para el próximo Sprint._
 
-**Desarrollo Retrospectivia Sprint 1:**
+**Desarrollo Retrospectivia Sprint 2:**
 
 _Identificación de puntos fuertes:_
 
-El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 1 identificación de áreas de mejora:
+El equipo identificó las prácticas y procesos que funcionaron bien durante el Sprint 2: compromiso y ganas de superar dificultades en los participantes que mantuvieron constancia. La práctica de la daily diaria hace que, los que participamos, estamos al tanto de lo que el otro está haciendo, además de ayudar a estar en el tema y tener permanencia.
+
+Identificación de áreas de mejora:
 Se discutieron las áreas en las que el equipo podría mejorar su rendimiento y eficiencia.
 
 * **¿Qué queremos mejorar?**
 La comunicación dentro del equipo, tanto de las dificultades como de las dudas que surjan
 La participación activa de todos los miembros del equipo.
+El compromiso con el conjunto.
 Aprender a trabajar en equipo y no hacer solo lo mínimo indispensable para que otros se ocupen.
 
 * **¿Qué hicimos bien?**
-Algunos miembros del equipo se pusieron el proyecto al hombro y sacaron adelante el sprint.
+Los miembros mas activos sacaron adelante el sprint.
 
 * **¿Qué debemos empezar a hacer?**
 Comunicar las dificultades y trabas que vayan surgiendo.
 Hacernos cargo de que estamos trabajando en equipo y que lo que cada uno deje de hacer lo tendrá que realizar otro miembro del equipo, sobrecargando de responsabilidades a otros.
 Asignarnos tareas que podamos realizar. Si la tarea es muy grande, dividirla en subtareas
-
-* **Planificación de acciones para el próximo Sprint:**
-Cada uno se asignará la tarea que crea que puede llevar adelante. Se evaluará si hay avances con respecto a las tareas asignadas y si no los hay, se asignará esa tarea a quien pueda realizarla.
-Diariamente comentaremos con el grupo en que estamos y que vamos a hacer con respecto al proyecto a través de la Daily que se encuentra en la sección Discussions.
-Intecionaremos para poner en conocimiento al conjunto si surjen inconvenientes, dudas, dificultades, etc
 
 
 
