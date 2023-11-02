@@ -51,3 +51,8 @@ Para crear un usuario administrador, se deber registrar el usuario mediante la a
 ![image](https://github.com/grupo-ispc-2023-2-0/workflix-app/assets/106571110/27695b74-083f-4de6-bd4e-af3a9a39497e)
 
 
+# Video explicativo de todo el proceso para correr la base de datos y la aplicación
+
+## https://youtu.be/QlHIeOVMwUU
+
+
