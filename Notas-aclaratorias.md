@@ -1,5 +1,9 @@
 ### Notas aclaratorias
 
+**Apk-Debug** 
+Aplicación instalable en Telefonos Android
+[Descarga Apk Workflix](https://github.com/grupo-ispc-2023-2-0/workflix-app/blob/main/app-debug.apk)
+
 El repositorio consta de tres carpetas: documentos, workflix y backend.
 
 **Carpeta documentos:**
